@@ -11,10 +11,15 @@ This challenge provides the following resources:
 + Relevant object assets and task initial conditions;
 + Raw demo trajectories transferred from corresponding primitive task in OakInk2.
 
-Participants need to submit the following files:
-+ Code snippets and corresponding instructions for rolling out trajectories in the simulation environment. (Only inference, no need for training)
-+ Model weight files if the submitted code requires them to run.
-The submission can be in two forms: 1. upload a link pointing to a public code repository containing the executable code and weights; 2. upload an archive containing the executable code and weights.
+Participants need to submit the following files (two methods):
++ (Method 1) Code snippets and corresponding instructions for rolling out trajectories in the simulation environment. (Only inference, no need for training)
++ (Method 1) Model weight files if the submitted code requires them to run.
++ (Method 2) Full simulator states of all synthesized trajectories.
+
+The submission can be in three forms: 
+1. upload a link pointing to a public code repository containing the executable code and weights; 
+2. upload an archive containing the executable code and weights;
+3. upload an archive containing the full simulator states of all synthesized trajectories.
 
 ## Important Dates
 + Submission deadline for results: September 15, 2024 (11:59PM PST)
