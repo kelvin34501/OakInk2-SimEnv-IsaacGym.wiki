@@ -40,7 +40,7 @@ Please report issues in our Github repository.
 ## Evaluation
 
 + In the evaluation of the challenge, a certain number of particles are initialized in the source container, and the success of the model is determined by calculating the proportion of particles transferred to the target container. The evaluation metric is the average success rate in the test scenes.
-+ Participants can change the pose of the target container and the starting pose of the hand, as long as these changes are explicitly stated.
++ Participants can change the pose of the target container and the starting pose of the hand, as long as these changes are explicitly stated. The pose of the source container should NOT be changed.
 
 ## Submission Method
 
