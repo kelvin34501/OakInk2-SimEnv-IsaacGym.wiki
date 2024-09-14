@@ -36,3 +36,14 @@ Please use the provided toolkit (this repo) to bootstrap development. Asset down
 ## Support
 
 Please report issues in our Github repository. 
+
+## Evaluation
+
++ In the evaluation of the challenge, a certain number of particles are initialized in the source container, and the success of the model is determined by calculating the proportion of particles transferred to the target container. The evaluation metric is the average success rate in the test scenes.
++ Participants can change the pose of the target container and the starting pose of the hand, as long as these changes are explicitly stated.
+
+## Submission Method
+
+Results can be submitted in two ways: 
++ Public submission, you can submit the link in an issue (GitHub/Hugging Face/Google Drive)
++ Email submission, send an email to kelvin34501 AT sjtu.edu.cn and provide instructions to download the submission files.
