@@ -45,5 +45,5 @@ Please report issues in our Github repository.
 ## Submission Method
 
 Results can be submitted in two ways: 
-+ Public submission, submit the link in an issue of this repository (GitHub/Hugging Face/Google Drive)
++ Public submission, submit the link in an issue of this repository (GitHub/Hugging Face/Google Drive).
 + Email submission, send an email to kelvin34501 AT sjtu.edu.cn and provide instructions to download the submission files.
